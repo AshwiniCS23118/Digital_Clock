@@ -27,3 +27,10 @@ Offline functionality
 Optional internet time synchronization
 
 
+4.Functional Features
+
+Alarm feature (support for multiple alarms)
+
+Simple interface for setting alarms
+
+No stopwatch or countdown required
