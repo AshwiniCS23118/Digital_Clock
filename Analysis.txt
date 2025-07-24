@@ -34,3 +34,10 @@ Alarm feature (support for multiple alarms)
 Simple interface for setting alarms
 
 No stopwatch or countdown required
+
+
+5.Security:
+
+No login or password protection required
+
+No data storage or sensitive information involved
