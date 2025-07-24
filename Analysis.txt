@@ -9,10 +9,21 @@ Include seconds in the time display
 Display date and day of the week
 
 
-2. Design & UI:
+2. Design & UI
 
 Clean, modern, and readable interface
 
 Responsive layout (works on desktop, tablet, mobile)
 
 Preferred use of basic fonts and soft color themes
+
+
+3. Platform & Technology
+
+Web-based (HTML, CSS, JavaScript)
+
+Offline functionality
+
+Optional internet time synchronization
+
+
