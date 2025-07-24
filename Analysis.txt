@@ -41,3 +41,11 @@ No stopwatch or countdown required
 No login or password protection required
 
 No data storage or sensitive information involved
+
+
+6.Deliverables:
+
+Complete working digital clock
+
+Source code
+
